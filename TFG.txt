@@ -1,20 +1,64 @@
-Nombre de la app
+Grado: DAM
 
-📸 AICHEF
+Plataforma: Android + iOS
 
-Escanea tu nevera con la cámara y descubre qué cocinar
+Tiempo: 1 año
 
-Funcionalidades
+Nombre: ChefAI
 
-IA reconoce ingredientes con la cámara
-Sugerencia automática de recetas
-Calorías y tiempo de preparación
-Comunidad social para compartir resultados
-Likes, comentarios y perfiles de usuario
-Login con Google
-Tecnologías
+Descripción:
 
-Flutter
-Firebase
-Google ML Kit / Gemini API
-Spoonacular API
+App que escanea tu nevera con la cámara, reconoce los ingredientes con IA y sugiere recetas. Incluye comunidad social, chat con chef IA, geolocalización de supermercados y debates entre usuarios.
+
+Funcionalidades:
+
+-Escaneo de nevera con IA
+
+-Reconoce ingredientes con la cámara automáticamente
+
+-Sugerencia automática de recetas
+
+-Calorías, tiempo de preparación y pasos detallados
+
+-Chat con chef IA por receta
+
+-Debate y consulta sobre técnicas, sustituciones e ingredientes
+
+-Comunidad social
+
+-Comparte resultados, likes, comentarios y perfiles de usuario
+
+-Geolocalización de supermercados
+
+-Encuentra el supermercado más cercano con los ingredientes que te faltan
+
+-Sistema de reportes de usuarios
+
+-La comunidad confirma disponibilidad de ingredientes en tiendas
+
+-Debates entre usuarios por ingrediente
+
+-Compara marcas, calidad y precio con votaciones de la comunidad
+
+-Sistema de tokens
+
+-Tokens semanales gratis + versión premium con tokens ilimitados
+
+-Login con Google
+
+-Sin registros complicados, un solo botón
+
+Tecnologías:
+
+-Flutter
+--Firebase
+-Gemini API
+-Google ML Kit
+-Google Maps API
+-Spoonacular API
+-Monetización
+
+Gratis:
+-Tokens semanales limitados
+Premium:
+-Tokens ilimitados + recetas exclusivas
