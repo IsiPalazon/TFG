@@ -1,0 +1,20 @@
+Nombre de la app
+
+📸 AICHEF
+
+Escanea tu nevera con la cámara y descubre qué cocinar
+
+Funcionalidades
+
+IA reconoce ingredientes con la cámara
+Sugerencia automática de recetas
+Calorías y tiempo de preparación
+Comunidad social para compartir resultados
+Likes, comentarios y perfiles de usuario
+Login con Google
+Tecnologías
+
+Flutter
+Firebase
+Google ML Kit / Gemini API
+Spoonacular API
